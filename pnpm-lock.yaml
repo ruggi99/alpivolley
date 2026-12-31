@@ -12,8 +12,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource/ubuntu':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.0.0
+        version: 6.0.0
       '@google-cloud/text-to-speech':
         specifier: ^7.3.1
         version: 7.3.1(supports-color@7.2.0)
@@ -273,8 +273,8 @@ packages:
   '@fontsource/roboto-mono@5.3.1':
     resolution: {integrity: sha512-yjxz2b7hK2UgC+cL2GTslEH5lQwSiG9kjryGvUek1lySCq/3Z04k4CqDeho0CAEo/v9zGDXK7HFZ/F3tt47HsA==}
 
-  '@fontsource/ubuntu@5.3.0':
-    resolution: {integrity: sha512-LsjJXgE430QLs8LKfn1RIFbbdGAiZBU1gao8ASa4Z2kGNGh7lMb7Rzx09v3bLLuuK+3XA/JSLgPWTAbLD6r1fg==}
+  '@fontsource/ubuntu@6.0.0':
+    resolution: {integrity: sha512-mrc+jJT6Dpy1FpAz+ovejIIF2sAqyte1oPCCNW/ow499zVVMc6QeUoUr3nZdkr8R8S0KFsP2c7cZzelK5w/oJw==}
 
   '@google-cloud/text-to-speech@7.3.1':
     resolution: {integrity: sha512-ktpkepz4FexgfH5YxP829RoBDMfroKTSU5BnXxOAh3Xn9uR37v5CWyAxCx9mzA5sdHrxskJFWuAwrd/b0h8Q3w==}
@@ -2949,7 +2949,7 @@ snapshots:
 
   '@fontsource/roboto-mono@5.3.1': {}
 
-  '@fontsource/ubuntu@5.3.0': {}
+  '@fontsource/ubuntu@6.0.0': {}
 
   '@google-cloud/text-to-speech@7.3.1(supports-color@7.2.0)':
     dependencies:
